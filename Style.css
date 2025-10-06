@@ -1,0 +1,108 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Antonio:wght@100..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Monsieur+La+Doulaise&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+/* STYLE POUR BODY */
+body {                              /* Style pour le corps de la page */
+    height: 100vh;
+    background-color: #fef0d3;
+    padding: 0 12%;
+}
+
+
+header {                               /* Style pour l'en-tête */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+a {                            /* Style pour les liens */
+    text-decoration: none;
+}
+
+.logo {                 /* Style pour le logo */
+    font-size: 25px;
+    font-weight: bold;
+    color: #81522e;   /* Couleur du texte du logo */
+}
+
+.menu a {
+    color: #333;      /* Couleur du texte des liens */  
+    transition: 0.5s; /* Transition pour un effet de survol plus fluide */ 
+}
+
+.menu ul {
+    display: flex;              /* Changer en flex pour aligner les éléments horizontalement */
+    list-style: none;         /* Supprimer les puces de la liste */
+    gap: 50px;             /* Espacement entre les éléments de la liste */
+    align-items: center;    /* Centrer verticalement les éléments */
+}
+
+
+.menu a:hover {
+    color: #81522e;  /* Couleur au survol des liens */
+} 
+
+.btn {                          /* Style pour le bouton */
+    padding: 8px 30px;
+    background-color: #81522e;  /* Couleur de fond du bouton */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;    
+    font-size: 17px; 
+    transition: 0.5s; /* Transition pour un effet de survol plus fluide */          
+
+}
+
+.btn:hover {
+    background-color: #af6d3b;  /* Couleur de fond du bouton au survol */
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.home h4 {
+    font-family: 'monsieur la doulaise', 'sans-serif';
+    font-size: 72px;
+    color: #81522e;
+}
+
+.home h1 {
+    font-size: 72px;
+    color: #81522e;
+    line-height: 72px;
+}
+
+.images {
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;                   /* Espacement entre les images */        
+}
+
+.images img {
+    width: 20%;             /* Largeur fixe pour toutes les images, prend 20% de la largeur total */
+    height: 354px;         /* Hauteur fixe pour toutes les images */
+    object-fit: cover;    /* Assure que l'image couvre bien son conteneur */
+    transition: 0.5s;     /* Transition pour un effet de survol plus fluide */
+    border-radius: 20px;          /* Bords arrondis pour les images */
+}
+
+.images img:hover {
+    width: 30%;             /* Largeur fixe pour toutes les images, prend 20% de la largeur total */
+    cursor: pointer;         /* Change le curseur au survol */
+    filter: contrast(1.2);        /* Augmente le contraste au survol */
+}
